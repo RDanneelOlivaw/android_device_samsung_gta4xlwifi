@@ -11,7 +11,6 @@ vendor/firmware/calliope_sram.bin
 vendor/etc/wifi/mx140_bt.hcf
 
 ## Camera dependencies
-vendor/lib/libexynoscamera3.so
 vendor/lib64/libexynoscamera3.so
 
 ## GPS
